@@ -1,58 +1,14 @@
 {
   "selecoes": [
     {
-      "id": "1b82",
-      "nome": "Brasil 2",
-      "logo": "https://upload.wikimedia.org/wikipedia/en/thumb/0/05/Flag_of_Brazil.svg/1200px-Flag_of_Brazil.svg.png",
-      "grupo": "G",
-      "conquistas": [
-        {
-          "ano": 1958,
-          "pais": "Suécia"
-        },
-        {
-          "ano": 1962,
-          "pais": "Chile"
-        },
-        {
-          "ano": 1970,
-          "pais": "México"
-        },
-        {
-          "ano": 1994,
-          "pais": "Estados Unidos"
-        },
-        {
-          "ano": 2002,
-          "pais": "Coreia do Sul/Japão"
-        }
-      ],
+      "nome": "Marrocos",
+      "grupo": "a",
+      "logo": "https://www.google.com/imgres?q=escudo%20sele%C3%A7ao%20marrocos&imgurl=https%3A%2F%2Fi.pinimg.com%2F736x%2F46%2F66%2Fbd%2F4666bd0803047eacd195fc2e58d3f522.jpg&imgrefurl=https%3A%2F%2Fbr.pinterest.com%2Fpin%2F19984792089084515%2F&docid=pYXdhEzAgbG0cM&tbnid=GWDerjvlQzC-GM&vet=12ahUKEwijnKHxlL2TAxV3j5UCHVaCKn4QnPAOegQIGRAB..i&w=736&h=1104&hcb=2&ved=2ahUKEwijnKHxlL2TAxV3j5UCHVaCKn4QnPAOegQIGRAB",
       "jogadores": [
-        {
-          "id": 1,
-          "nome": "Neymar",
-          "camisa": 10,
-          "posicao": "Atacante",
-          "titular": true,
-          "gols": 79
-        },
-        {
-          "id": 2,
-          "nome": "Alisson",
-          "camisa": 1,
-          "posicao": "Goleiro",
-          "titular": true,
-          "gols": 0
-        },
-        {
-          "id": 3,
-          "nome": "Casemiro",
-          "camisa": 5,
-          "posicao": "Volante",
-          "titular": true,
-          "gols": 12
-        }
-      ]
+        "Rodolfo"
+      ],
+      "id": "uVqvmnmnKAA"
     }
-  ]
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
 }
