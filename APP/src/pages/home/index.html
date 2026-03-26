@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<title>Menu - Copa do Mundo</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #020617, #0f172a);
+    color: white;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.container {
+    text-align: center;
+}
+
+h1 {
+    margin-bottom: 40px;
+    font-size: 40px;
+}
+
+.menu {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+}
+
+.card {
+    background: #1e293b;
+    padding: 30px;
+    border-radius: 12px;
+    width: 200px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: scale(1.05);
+    background: #334155;
+}
+
+a {
+    text-decoration: none;
+    color: white;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>Copa do Mundo</h1>
+
+    <div class="menu">
+
+        <a href="./APP/src/pages/selecoes/index.html">
+            <div class="card">
+                <h2>Seleções</h2>
+                <p>Gerenciar seleções</p>
+            </div>
+        </a>
+
+        <a href="./APP/src/pages/jogadores/index.html?id=1">
+            <div class="card">
+                <h2>Jogadores</h2>
+                <p>Ver jogadores</p>
+            </div>
+        </a>
+
+    </div>
+
+</div>
+
+</body>
+</html>

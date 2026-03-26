@@ -1,5 +1,4 @@
-const dominio = "http://localhost";
+const dominio = window.location.origin;
 const port = "3000";
-const baseUrl = `${dominio}:${port}`;
 
-export { baseUrl };
+export const baseUrl = `${dominio.replace(/:\d+$/, "")}:${port}`;
