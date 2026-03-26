@@ -78,3 +78,62 @@ input {
 .btn-ver:hover {
     background: #1d4ed8;
 }
+
+#lista-selecoes {
+    margin-top: 30px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.card {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    background: #1e293b;
+    padding: 15px;
+    border-radius: 12px;
+    transition: 0.3s;
+}
+
+.card:hover {
+    background: #334155;
+    transform: scale(1.01);
+}
+
+.card-info {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.card img {
+    width: 70px;
+    height: 70px;
+    object-fit: contain;
+    background: white;
+    border-radius: 8px;
+    padding: 5px;
+}
+
+.card-text h3 {
+    margin: 0;
+}
+
+.card-text p {
+    margin: 5px 0 0;
+    color: #94a3b8;
+}
+
+.btn-ver {
+    background: #2563eb;
+    color: white;
+    padding: 8px 14px;
+    border-radius: 8px;
+    text-decoration: none;
+}
+
+.btn-ver:hover {
+    background: #1d4ed8;
+}

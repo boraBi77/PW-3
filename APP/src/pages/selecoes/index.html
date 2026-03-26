@@ -7,6 +7,8 @@
 </head>
 <body>
 
+<button onclick="voltar()">⬅ Voltar</button>
+
 <h1>Seleções</h1>
 
 <div id="lista-selecoes"></div>
@@ -16,9 +18,17 @@
 <form id="form-selecao">
   <input type="text" id="nome" placeholder="Nome" required>
   <input type="text" id="grupo" placeholder="Grupo" required>
-  <input type="text" id="logo" placeholder="URL da logo" required>
+  <input type="text" id="logo" placeholder="Link foto logo" required>
   <button type="submit">Cadastrar</button>
 </form>
+
+<div id="lista-selecoes"></div>
+
+<script>
+function voltar() {
+    window.location.href = "../home/index.html";
+}
+</script>
 
 <script type="module" src="./index.js"></script>
 </body>

@@ -1,59 +1,53 @@
-import { getSelecao, putSelecao } from "../../services/selecoes.service.js";
+import { getSelecoes } from "../../services/selecoes.service.js";
 
-const params = new URLSearchParams(window.location.search);
-const id = params.get("id");
-
-const lista = document.getElementById("lista-jogadores");
-const titulo = document.getElementById("nome-selecao");
-const form = document.getElementById("form-jogador");
+const lista = document.getElementById("lista");
 
 async function carregar() {
-    const selecao = await getSelecao(id);
+    try {
+        const selecoes = await getSelecoes();
 
-    titulo.textContent = selecao.nome;
+        lista.innerHTML = "";
 
-    lista.innerHTML = "";
+        const fragment = document.createDocumentFragment();
 
-    selecao.jogadores.forEach((jogador, index) => {
-        const li = document.createElement("li");
+        selecoes.forEach(selecao => {
 
-        li.innerHTML = `
-            ${jogador}
-            <button class="remover" data-index="${index}">X</button>
-        `;
+            if (!selecao.jogadores) return;
 
-        lista.appendChild(li);
-    });
+            selecao.jogadores.forEach(jogador => {
 
-    document.querySelectorAll(".remover").forEach(btn => {
-        btn.addEventListener("click", async () => {
-            const index = btn.dataset.index;
+    if (typeof jogador === "string") {
+        jogador = {
+            nome: jogador,
+            posicao: "Não informado",
+            foto: "https://via.placeholder.com/80"
+        };
+    }
 
-            const selecao = await getSelecao(id);
+    if (!jogador || !jogador.nome) return;
 
-            selecao.jogadores.splice(index, 1);
+    const card = document.createElement("div");
+    card.classList.add("card-jogador");
 
-            await putSelecao(id, selecao);
+    card.innerHTML = `
+        <img src="${jogador.foto || 'https://via.placeholder.com/80'}">
+        <div>
+            <h3>${jogador.nome}</h3>
+            <p>${jogador.posicao || 'Sem posição'}</p>
+            <span>${selecao.nome}</span>
+        </div>
+    `;
 
-            carregar();
-        });
-    });
-}
-
-form.addEventListener("submit", async (e) => {
-    e.preventDefault();
-
-    const input = document.getElementById("novo-jogador");
-
-    const selecao = await getSelecao(id);
-
-    selecao.jogadores.push(input.value);
-
-    await putSelecao(id, selecao);
-
-    form.reset();
-
-    carregar();
+    fragment.appendChild(card);
 });
+        });
+
+        lista.appendChild(fragment);
+
+    } catch (erro) {
+        console.error("Erro ao carregar jogadores:", erro);
+        lista.innerHTML = "<p>Erro ao carregar jogadores</p>";
+    }
+}
 
 carregar();

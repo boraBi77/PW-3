@@ -5,26 +5,12 @@
 <title>Jogadores</title>
 <link rel="stylesheet" href="./index.css">
 </head>
+
 <body>
 
-<button onclick="voltar()">⬅ Voltar</button>
+<h1>Todos os Jogadores</h1>
 
-<h1>Jogadores</h1>
-
-<h2 id="nome-selecao"></h2>
-
-<ul id="lista-jogadores"></ul>
-
-<form id="form-jogador">
-    <input type="text" id="novo-jogador" placeholder="Nome do jogador" required>
-    <button type="submit">Adicionar</button>
-</form>
-
-<script>
-function voltar() {
-    window.location.href = "../selecoes/index.html";
-}
-</script>
+<div id="lista"></div>
 
 <script type="module" src="./index.js"></script>
 </body>
